@@ -1,0 +1,2 @@
+# Giữ thư mục uploads/ trong git mặc dù trống.
+# Khi deploy, IIS app pool WebPool cần có quyền Modify lên thư mục này.
