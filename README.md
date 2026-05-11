@@ -51,3 +51,5 @@ Mạng: VirtualBox **Host-Only** `10.10.10.0/24`, không có NAT khi vào pha t�
 | 5 | [docs/05-kali-attacker.md](docs/05-kali-attacker.md) | Setup Kali + tải tool tấn công |
 | 6 | [docs/06-attack-walkthrough.md](docs/06-attack-walkthrough.md) | **Chuỗi tấn công đầy đủ — 12 bước** |
 | 7 | [docs/07-defense-detection.md](docs/07-defense-detection.md) | Mitigation + detection (Sysmon, Event log) |
+
+**Báo cáo chi tiết tại:** [HN_LeTrungHieu_FinalProject.pdf](/HN_LeTrungHieu_FinalProject.pdf)

@@ -126,5 +126,4 @@ Add-MpPreference -AttackSurfaceReductionRules_Ids d1e49aac-8f56-4280-b9ba-993a6d
 | Dump LSASS | Sysmon | 10 (ProcessAccess) | `TargetImage`, `GrantedAccess` | `TargetImage = lsass.exe` AND `GrantedAccess` chứa `0x1010`, `0x1410`, `0x1438`, `0x143a`, `0x1fffff` |
 | Procdump cụ thể | Sysmon | 1 + 11 | `CommandLine`, `TargetFilename` | `procdump*` trong CommandLine; file `*.dmp` được tạo |
 
-Báo cáo chi tiết xem tại Final_Report.pdf
 
